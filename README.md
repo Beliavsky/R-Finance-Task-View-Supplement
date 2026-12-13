@@ -64,6 +64,8 @@ R Finance packages not listed in the [Empirical Finance Task View](https://cran.
 
 [Euronext](https://cran.r-project.org/web/packages/Euronext/index.html): Retrieve Historical Data of Companies Listed on the 'Euronext' Stock Exchange
 
+[ExactVaRTest](https://cran.r-project.org/web/packages/ExactVaRTest/index.html): Exact Finite-Sample Value-at-Risk Back-Testing
+
 [farr](https://cran.r-project.org/web/packages/farr/index.html): Data and Code for Financial Accounting Research
 
 [fcl](https://cran.r-project.org/web/packages/fcl/index.html): A financial calculator that provides very fast implementations of common financial indicators using 'Rust' code
